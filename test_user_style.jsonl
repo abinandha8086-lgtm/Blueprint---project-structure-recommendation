@@ -1,0 +1,30 @@
+{"text":"I have 2,000 chest X-ray images and pneumonia is rare; build a one-GPU design.","task_type":"image-classification","loss":"cross_entropy","optimizer":"adamw","metrics":["precision_recall_f1","auc_roc"]}
+{"text":"Classify customer support tickets with 50,000 texts on a small CPU server.","task_type":"text-classification","loss":"cross_entropy","optimizer":"sgd","metrics":["accuracy"]}
+{"text":"Detect cars and pedestrians in 10k dashboard-camera frames using one GPU.","task_type":"object-detection","loss":"cross_entropy","optimizer":"adamw","metrics":["map"]}
+{"text":"Segment tumors in 500 MRI slices; the dataset is small and labels are noisy.","task_type":"semantic-segmentation","loss":"cross_entropy","optimizer":"adamw","metrics":["iou_dice"]}
+{"text":"Extract organizations and people from legal documents for an academic prototype.","task_type":"named-entity-recognition","loss":"cross_entropy","optimizer":"adamw","metrics":["precision_recall_f1"]}
+{"text":"Generate short product descriptions from tabular attributes with Colab.","task_type":"text-generation","loss":"cross_entropy","optimizer":"adamw","metrics":["accuracy"]}
+{"text":"Forecast daily retail demand from 1 million sensor observations.","task_type":"time-series-forecasting","loss":"mse","optimizer":"adamw","metrics":["rmse_mae"]}
+{"text":"Recommend movies to users with 50,000 interactions and a modest cloud instance.","task_type":"recommender-system","loss":"cross_entropy","optimizer":"adamw","metrics":["map"]}
+{"text":"Find unusual machine readings in a 20k-row sensor dataset with missing values.","task_type":"anomaly-detection","loss":"binary_cross_entropy","optimizer":"adamw","metrics":["auc_roc"]}
+{"text":"Predict house prices from 3,000 listings using a single CPU.","task_type":"regression","loss":"mse","optimizer":"sgd","metrics":["rmse_mae"]}
+{"text":"Build a binary image classifier with 800 skin-lesion photos and severe imbalance.","task_type":"image-classification","loss":"cross_entropy","optimizer":"adamw","metrics":["precision_recall_f1","auc_roc"]}
+{"text":"Classify 15k news articles on one small GPU; categories have duplicate records.","task_type":"text-classification","loss":"cross_entropy","optimizer":"adamw","metrics":["accuracy"]}
+{"text":"Create bounding boxes for 4,500 warehouse items with limited GPU memory.","task_type":"object-detection","loss":"cross_entropy","optimizer":"adamw","metrics":["map"]}
+{"text":"Segment satellite imagery, 12k patches, on two GPUs, where classes are rare.","task_type":"semantic-segmentation","loss":"cross_entropy","optimizer":"adamw","metrics":["precision_recall_f1","auc_roc","iou_dice"]}
+{"text":"Tag symptoms and medications in clinical notes; 8k documents and a CPU only.","task_type":"named-entity-recognition","loss":"cross_entropy","optimizer":"sgd","metrics":["precision_recall_f1"]}
+{"text":"Write summaries for support chats; a 7B model is unavailable, use Colab.","task_type":"text-generation","loss":"cross_entropy","optimizer":"adamw","metrics":["accuracy"]}
+{"text":"Predict hourly energy use for 5k days with outliers and no accelerator.","task_type":"time-series-forecasting","loss":"mse","optimizer":"sgd","metrics":["rmse_mae"]}
+{"text":"Build an e-commerce recommender from sparse user-item events on one GPU.","task_type":"recommender-system","loss":"cross_entropy","optimizer":"adamw","metrics":["map"]}
+{"text":"Detect fraud anomalies in 100k transactions with highly imbalanced classes.","task_type":"anomaly-detection","loss":"binary_cross_entropy","optimizer":"adamw","metrics":["precision_recall_f1","auc_roc"]}
+{"text":"Estimate delivery duration from 25k tabular trips on a modest server.","task_type":"regression","loss":"mse","optimizer":"adamw","metrics":["rmse_mae"]}
+{"text":"Classify plant leaves from 1,200 images despite domain shift.","task_type":"image-classification","loss":"cross_entropy","optimizer":"adamw","metrics":["accuracy"]}
+{"text":"Detect sarcasm in 30k tweets with noisy labels and two GPUs.","task_type":"text-classification","loss":"cross_entropy","optimizer":"adamw","metrics":["accuracy"]}
+{"text":"Localize defects in PCB images using 900 samples and a single GPU.","task_type":"object-detection","loss":"cross_entropy","optimizer":"adamw","metrics":["map"]}
+{"text":"Separate road, vehicles, and people in urban video frames with 6k annotations.","task_type":"semantic-segmentation","loss":"cross_entropy","optimizer":"adamw","metrics":["iou_dice"]}
+{"text":"Extract named entities from 10k social posts in a single-CPU environment.","task_type":"named-entity-recognition","loss":"cross_entropy","optimizer":"sgd","metrics":["precision_recall_f1"]}
+{"text":"Generate SQL queries from text using 40k examples and one GPU.","task_type":"text-generation","loss":"cross_entropy","optimizer":"adamw","metrics":["accuracy"]}
+{"text":"Forecast store traffic with 2k weekly observations and missing values.","task_type":"time-series-forecasting","loss":"mse","optimizer":"adamw","metrics":["rmse_mae"]}
+{"text":"Rank articles for each reader using 200k interactions and high dimensionality.","task_type":"recommender-system","loss":"cross_entropy","optimizer":"adamw","metrics":["map"]}
+{"text":"Flag unusual credit-card activity where positive cases are rare.","task_type":"anomaly-detection","loss":"binary_cross_entropy","optimizer":"adamw","metrics":["precision_recall_f1","auc_roc"]}
+{"text":"Predict student exam scores from 6k rows with noisy measurements.","task_type":"regression","loss":"mse","optimizer":"adamw","metrics":["rmse_mae"]}
